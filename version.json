@@ -1,7 +1,7 @@
 {
-  "version": "1.5.1",
-  "download_url": "https://github.com/Amaury-codes/Scantinel/releases/download/v1.5.1/Scantinel.exe",
+  "version": "1.5.2",
+  "download_url": "https://github.com/Amaury-codes/Scantinel/releases/download/v1.5.2/Scantinel.exe",
   "release_page": "https://github.com/Amaury-codes/Scantinel/releases/latest",
-  "release_notes": "New Completed status with project closing and archiving; targets are no longer overwritten when a project's planning changes; Global Overview shows net margin since project start; page titles stay visible while scrolling; fixes for project renaming, Financials years, Excel exports and special characters in names.",
-  "release_date": "2026-11-09"
+  "release_notes": "Responsive layouts for large and small windows. Dashboard pacing and report targets follow scheduled workdays, with corrected monthly date ranges. Client and Internal PDF exports include the progress ring and both distribution charts, with aligned and paginated A4 tables.",
+  "release_date": "2026-12-01"
 }
