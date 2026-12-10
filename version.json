@@ -1,7 +1,7 @@
 {
-  "version": "1.5.2",
-  "download_url": "https://github.com/Amaury-codes/Scantinel/releases/download/v1.5.2/Scantinel.exe",
-  "release_page": "https://github.com/Amaury-codes/Scantinel/releases/latest",
-  "release_notes": "Responsive layouts for large and small windows. Dashboard pacing and report targets follow scheduled workdays, with corrected monthly date ranges. Client and Internal PDF exports include the progress ring and both distribution charts, with aligned and paginated A4 tables.",
-  "release_date": "2026-12-01"
+  "version": "1.5.105",
+  "download_url": "https://updates.anotherfinemess.app/8356322d-cb45-4615-bbf1-283907d4924a/releases/6d10736c-c4ca-45ff-8188-6f3b8058330c/1-1-Scantinel.exe",
+  "release_page": "https://updates.anotherfinemess.app/8356322d-cb45-4615-bbf1-283907d4924a/releases/a9592594-2c99-4e8c-8257-bdcf580e3b3b/1-1-Scantinel.dmg",
+  "release_notes": "This update introduces our new automatic update system. Future updates will be delivered through our new update server. On macOS, download the disk image, quit Scantinel and replace the application in Applications.",
+  "release_date": "2026-12-10"
 }
